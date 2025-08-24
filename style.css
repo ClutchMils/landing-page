@@ -14,11 +14,20 @@ a {
     text-decoration: none;
 }
 
+p {
+    margin-top: 1px;
+}
+
+button {
+    background-color: #3882f6;
+}
+
 .header {
     display: flex;
     align-items: center;
     background-color: #1F2937;
     justify-content: space-between;
+    padding: 0px 248px;
 }
 
 .logo {
@@ -40,23 +49,90 @@ margin: 8px 64px;
 .hero {
     display: flex;
     justify-content: center;
-    padding: 64px;
+    padding: 56px;
     background-color: #1F2937;
-    gap: 48px;
+    gap: 64px;
 }
 
 .main-text {
     font-size: 48px;
     color: #F9FAF8;
-    margin-bottom: 8px;
+    /* margin-bottom: 8px; */
 }
 
-.secondary-text {
+.secondary-text, .image-text {
     font-size: 18px;
     color: #E537EB;
+}
+
+.image-text {
+    text-align: center;
+    text-wrap: wrap;
 }
 
 .image img {
     width: 300px;
     height: auto;
 }
+
+.subtext-image {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    padding: 16px;
+    margin: 0px 256px;
+}
+
+.subtext-image img {
+    height: 150px;
+    width: auto;
+}
+
+.information {
+    font-size: 36px;
+    color: #1F2937;
+    text-align: center;
+    font-weight: 900;
+    margin-top: 8px;
+}
+
+.quote {
+    font-size: 36px;
+    font-style: italic;
+    font-weight: 100;
+    margin: 0px 286px;
+}
+
+.author {
+    font-size: 24px;
+    text-align: right;
+    margin-right: 72px;
+}
+
+.footer {
+    background-color: #3882f6;
+    color: #F9FAF8;
+    margin: 0px 256px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 72px;
+}
+
+.all-corners {
+    border-radius: 4px;
+}
+
+.white-border {
+    border-color: white;
+    color: #F9FAF8;
+}
+
+.no-border {
+    border: none;
+}
+
+#bordered-image {
+    border: 3px solid #3882f6;
+}
+
